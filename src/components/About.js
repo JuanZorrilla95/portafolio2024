@@ -23,13 +23,13 @@ const itemVariants = {
 };
 
 const highlightsEs = [
-  { icon: FiCode, title: '3.5+ a\u00f1os', description: 'de experiencia en desarrollo Full-Stack' },
+  { icon: FiCode, title: '4+ a\u00f1os', description: 'de experiencia en desarrollo Full-Stack' },
   { icon: FiZap, title: 'Aprendizaje continuo', description: 'Siempre explorando nuevas tecnolog\u00edas' },
   { icon: FiCoffee, title: 'Automatizo', description: 'procesos digitales de empresas B2B' },
 ];
 
 const highlightsEn = [
-  { icon: FiCode, title: '3.5+ years', description: 'of Full-Stack development experience' },
+  { icon: FiCode, title: '4+ years', description: 'of Full-Stack development experience' },
   { icon: FiZap, title: 'Continuous learner', description: 'Always exploring new technologies' },
   { icon: FiCoffee, title: 'I automate', description: 'digital processes for businesses. Help companies digitize their operations.' },
 ];
